@@ -1,0 +1,21 @@
+# Keep research data and private evidence outside version control
+/data/
+/validation_exports/
+/outputs/
+/cache/
+/logs/
+/private/
+*.parquet
+*.jsonl
+*.xlsx
+*.zip
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+Thumbs.db
+# Runtime config copies (archival snapshots under configs/ are tracked)
