@@ -1,0 +1,8 @@
+stage_order,pipeline_stage,claim_combinations,distinct_asins,distinct_gtins,pct_of_v1_candidates_asin,pct_of_matched_asin
+1,Raw Amazon Grocery & Gourmet Food catalog,,603274,,2022.37,10596.77
+2,V1 keyword claim candidates (sugar/fat/sodium-free),31548.0,29830,,100.0,523.98
+3,Exact GTIN-14 barcode linked to Open Food Facts,6084.0,5693,5118.0,19.08,100.0
+4,Conservative explicit title/standalone claim filter,3293.0,3159,2835.0,10.59,55.49
+5,US-tagged & finite serving nutrient assessable,1318.0,1261,1108.0,4.23,22.15
+6,Passes numeric plausibility checks (Block 3E),1128.0,1076,950.0,3.61,18.9
+7,Uniform exploratory analytical cohort (Block 3F/4A),1114.0,1062,937.0,3.56,18.65

@@ -1,0 +1,2 @@
+task,cv_scheme,positive_base_rate,oof_roc_auc,mean_fold_roc_auc,sd_fold_roc_auc,oof_pr_auc,mean_fold_pr_auc,sd_fold_pr_auc
+Predict screened exceedance from Amazon listing metadata,5-fold StratifiedGroupKFold (gtin14),0.0754,0.5933,0.5945,0.0744,0.1341,0.1818,0.0833

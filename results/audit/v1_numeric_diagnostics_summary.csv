@@ -1,0 +1,4 @@
+claim_type,assessable_combinations,impossible_serving_mass,extreme_standardized_value,preparation_ambiguity,basis_disagreement,off_quality_errors,requires_numeric_review
+fat_free,651,0,0,13,0,51,64
+sodium_free,151,0,0,0,0,16,16
+sugar_free,516,1,0,9,0,104,110

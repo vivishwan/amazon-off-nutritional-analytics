@@ -1,0 +1,7 @@
+claim_type,screen_status,reviewed_n,distinct_gtins,identity_compatible,claim_explicit_target,nutrition_usable,all_three_pass
+fat_free,at_or_above_serving_threshold,52,47,46 (88.5%),28 (53.8%),40 (76.9%),17 (32.7%)
+fat_free,below_serving_threshold,20,20,20 (100.0%),18 (90.0%),18 (90.0%),16 (80.0%)
+sodium_free,at_or_above_serving_threshold,6,5,6 (100.0%),6 (100.0%),6 (100.0%),6 (100.0%)
+sodium_free,below_serving_threshold,20,20,20 (100.0%),20 (100.0%),17 (85.0%),17 (85.0%)
+sugar_free,at_or_above_serving_threshold,71,62,57 (80.3%),62 (87.3%),46 (64.8%),31 (43.7%)
+sugar_free,below_serving_threshold,20,20,16 (80.0%),19 (95.0%),13 (65.0%),8 (40.0%)

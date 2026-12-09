@@ -1,0 +1,4 @@
+claim_type,below_serving_threshold,at_or_above_serving_threshold,not_assessable,assessable,total_retained,preliminary_exceedance_pct
+fat_free,599,52,628,651,1279,7.99
+sodium_free,145,6,162,151,313,3.97
+sugar_free,445,71,1185,516,1701,13.76

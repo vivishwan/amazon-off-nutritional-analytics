@@ -1,0 +1,11 @@
+# Core versions recorded in the original run (Python 3.11.16).
+# Not a tested lockfile; optional historical environment probes are excluded.
+numpy==2.4.6
+pandas==3.0.5
+pyarrow==25.0.0
+duckdb==1.5.5
+scipy==1.17.1
+scikit-learn==1.9.0
+matplotlib==3.11.1
+huggingface-hub==1.30.0
+ipykernel==7.3.0

@@ -1,0 +1,6 @@
+model,cv_scheme,oof_rmse,mean_fold_rmse,sd_fold_rmse,oof_mae,oof_r2,mean_fold_r2
+M0: Dummy Mean Baseline,10-fold GroupKFold (gtin14),0.6519,0.6491,0.0636,0.4852,-0.0028,-0.0155
+M1: Ridge — Metadata Only,10-fold GroupKFold (gtin14),0.6237,0.6202,0.0684,0.4395,0.0821,0.072
+M2: Ridge — Metadata + Screened Exceedance,10-fold GroupKFold (gtin14),0.6241,0.6207,0.0682,0.4398,0.0808,0.0705
+M3: Ridge — Metadata + Continuous Threshold Ratio,10-fold GroupKFold (gtin14),0.625,0.6216,0.0687,0.4406,0.0781,0.0681
+M4: Random Forest — Metadata + Screened Exceedance,10-fold GroupKFold (gtin14),0.6262,0.6234,0.0618,0.4401,0.0746,0.0618

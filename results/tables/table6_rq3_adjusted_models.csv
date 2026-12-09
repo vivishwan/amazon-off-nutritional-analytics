@@ -1,0 +1,6 @@
+model,n_rows,n_gtin_clusters,r_squared,target_term,beta,gtin_cluster_se,ci_95,t_stat,p_value
+M1: Pooled + Claim FE (Unadjusted),1114,937,0.0115,is_screen_exceedance,-0.0034,0.069,"[-0.139, +0.132]",-0.05,0.9602
+M2: Pooled + Full Metadata Controls,1114,937,0.1152,is_screen_exceedance,-0.0354,0.0691,"[-0.171, +0.100]",-0.513,0.6082
+M3a: Fat-Free + Full Metadata Controls,575,511,0.1424,is_screen_exceedance,0.1286,0.0789,"[-0.026, +0.284]",1.631,0.1035
+M3b: Sugar-Free + Full Metadata Controls,404,348,0.0987,is_screen_exceedance,-0.1138,0.1061,"[-0.323, +0.095]",-1.073,0.2842
+M4: Pooled Continuous log1p(threshold_ratio),1114,937,0.1153,log1p_threshold_ratio,-0.0178,0.0322,"[-0.081, +0.045]",-0.554,0.5798

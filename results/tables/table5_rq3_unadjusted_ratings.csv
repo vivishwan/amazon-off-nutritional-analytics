@@ -1,0 +1,5 @@
+stratum,n_below,gtins_below,mean_below,sd_below,median_below,iqr_below,n_exceed,gtins_exceed,mean_exceed,sd_exceed,median_exceed,iqr_exceed,diff_mean_exceed_minus_below,gtin_boot_95ci,gtin_boot_p,rank_biserial_r,mwu_p
+fat_free,545,482,4.134,0.688,4.3,0.8,30,29,4.28,0.468,4.35,0.47,0.146,"[-0.024, +0.300]",0.0776,0.0741,0.4936
+sodium_free (descriptive only),129,115,4.317,0.617,4.5,0.5,6,5,4.15,0.616,4.2,0.58,-0.167,N/A (n=6 descriptive),,,
+sugar_free,356,305,4.088,0.603,4.2,0.62,48,43,4.006,0.678,4.2,0.8,-0.081,"[-0.291, +0.120]",0.4383,-0.0314,0.7236
+pooled_all_claims,1030,865,4.141,0.654,4.3,0.7,84,77,4.114,0.614,4.3,0.62,-0.027,"[-0.167, +0.110]",0.7011,-0.0391,0.55

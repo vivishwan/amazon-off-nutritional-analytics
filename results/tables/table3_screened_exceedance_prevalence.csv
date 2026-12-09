@@ -1,0 +1,4 @@
+claim_type,retained_n,distinct_gtins,exceedance_n,exceedance_pct,gtin_cluster_95ci,gtin_level_any_exceedance_pct,basis_100g_exceedance_pct,basis_serving_exceedance_pct,sens_no_mismatch_pct,sens_no_review_fail_pct
+fat_free,575,511,30,5.22,"[3.42%, 7.17%]",5.68,4.66% (n=429),6.85% (n=146),5.05% (29/574),3.04% (17/560)
+sodium_free,135,120,6,4.44,"[0.76%, 8.76%]",4.17,4.76% (n=126),0.00% (n=9),4.44% (6/135),4.44% (6/135)
+sugar_free,404,348,48,11.88,"[8.44%, 15.56%]",12.36,10.48% (n=315),16.85% (n=89),11.69% (47/402),8.14% (31/381)

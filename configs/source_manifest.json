@@ -1,0 +1,20 @@
+[
+  {
+    "name": "amazon",
+    "repo_id": "McAuley-Lab/Amazon-Reviews-2023",
+    "filename": "raw/meta_categories/meta_Grocery_and_Gourmet_Food.jsonl",
+    "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+    "local_path": "/path/to/workspace/amazon_grocery_off/data/raw/amazon/raw/meta_categories/meta_Grocery_and_Gourmet_Food.jsonl",
+    "size_bytes": 1382105675,
+    "acquired_at": "2026-12-07T23:13:23.214415+00:00"
+  },
+  {
+    "name": "openfoodfacts",
+    "repo_id": "openfoodfacts/product-database",
+    "filename": "food.parquet",
+    "revision": "4b9b2f25932e229911926ea0365879091f299d9e",
+    "local_path": "/path/to/workspace/amazon_grocery_off/data/raw/openfoodfacts/food.parquet",
+    "size_bytes": 7795567430,
+    "acquired_at": "2026-12-07T23:15:17.528996+00:00"
+  }
+]

@@ -1,0 +1,7 @@
+claim_type,screen_status,reviewed_n,distinct_gtins,review_pass_n,identity_compatible_n,claim_explicit_n,nutrition_usable_n,review_pass_pct
+fat_free,at_or_above_serving_threshold,52,47,17,46,28,40,32.69
+fat_free,below_serving_threshold,20,20,16,20,18,18,80.0
+sodium_free,at_or_above_serving_threshold,6,5,6,6,6,6,100.0
+sodium_free,below_serving_threshold,20,20,17,20,20,17,85.0
+sugar_free,at_or_above_serving_threshold,71,62,31,57,62,46,43.66
+sugar_free,below_serving_threshold,20,20,8,16,19,13,40.0
